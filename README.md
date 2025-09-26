@@ -62,7 +62,8 @@ conda activate vision
 
 ```bash
 # 查看虚拟环境 pip 位置，防止库安装到本地环境
-which pip
+which pip  # Linux
+where pip  # Windows
 /home/h/anaconda3/envs/vision/bin/pip -r requirements.txt
 
 # 选择性安装(推荐)
