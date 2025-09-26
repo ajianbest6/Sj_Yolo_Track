@@ -1,0 +1,40 @@
+# python 3.10
+
+# pytorch
+torch==2.7.1
+torchvision==0.22.1
+
+# ultralytics
+ultralytics==8.3.174
+lap==0.5.12
+grad-cam
+flash_attn==2.8.2  # https://github.com/Dao-AILab/flash-attention/releases/
+
+# kagglehub(datasets download)
+kagglehub
+
+# supervision
+# inference-gpu==0.54.1
+supervision==0.27.0rc1
+
+# trackers
+trackers[deepsort]
+trackers==2.0.1
+
+# jupyter notebook
+ipykernel
+ipywidgets
+
+# PyQt6
+PyQt6
+
+# Gradio
+gradio==5.44.1
+
+# grpc
+grpcio==1.65.4
+grpcio-tools==1.65.4
+protobuf==5.28.0
+
+# pytest
+pytest

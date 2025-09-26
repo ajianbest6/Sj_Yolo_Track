@@ -1,0 +1,30 @@
+[project]
+name = "Sj_Yolo_Track"
+version = "0.1.0"
+description = "基于YOLO目标检测/跟踪系统"
+authors = [
+    { name = "ajianbest6", email = "3036474507@qq.com" },
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch==2.7.1",
+    "torchvision==0.22.1",
+    "ultralytics==8.3.174",
+    "lap==0.5.12",
+    "grad-cam",
+    "kagglehub",
+    "supervision==0.27.0rc1",
+    "trackers[deepsort]",
+    "trackers==2.0.1",
+    "ipykernel",
+    "ipywidgets",
+    "PyQt6",
+    "gradio==5.44.1",
+    "pytest",
+    "einops==0.8.1",
+    "flash-attn==2.8.2"
+]
+
+# [project.urls]
+# Repository = ""
