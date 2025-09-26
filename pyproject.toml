@@ -26,5 +26,5 @@ dependencies = [
     "flash-attn==2.8.2"
 ]
 
-# [project.urls]
-# Repository = ""
+[project.urls]
+Repository = "https://github.com/ajianbest6/Sj_Yolo_Track"
